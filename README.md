@@ -1,6 +1,6 @@
 # First django project
 
-## Install
-
 ## Run
 
+команда в терминале 
+python .\manage.py runserver
